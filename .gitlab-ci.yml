@@ -1,0 +1,24 @@
+variables:
+
+  PROJECT_NAMESPACE: my-namespace
+  CI_PROJECT_NAME: my-project
+  IMAGE_TAG: latest
+
+stages:
+  - test
+  - build
+  - push
+
+build:
+  stage: build
+  script:
+    - echo "stage build"
+test:
+  stage: test
+  script:
+    - echo "stage test"
+
+deploy:
+  stage: deploy
+  script:
+     - echo "stage deploy"
